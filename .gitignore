@@ -1,0 +1,25 @@
+# 第三方上游仓库：OpenMOSS-Team/MOSS-Transcribe-Diarize 官方克隆
+# 自带独立 .git 与 .venv（Windows 侧客户端环境），不纳入本仓库；获取方式见 README.md
+/MOSS-Transcribe-Diarize/
+
+# 运行产物（可由 scripts 重新生成）
+/results/
+
+# 测试媒体数据（体积大，本地自备）
+/test_data/
+*.wav
+*.flac
+*.mp4
+*.m4a
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 临时/日志
+*.tmp
+*.log
+*.out
